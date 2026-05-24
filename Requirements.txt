@@ -1,0 +1,16 @@
+psutil
+pandas
+openpyxl
+GPUtil
+ 
+# Librería estándar de Python (no requieren instalación):
+# socket
+# ssl
+# time
+# statistics
+# datetime
+ 
+# NOTA: También se requiere tener instalado OpenSSL en el sistema operativo
+# para poder levantar el servidor TLS desde la terminal antes de ejecutar el script.
+# Descarga OpenSSL para Windows en: https://slproweb.com/products/Win32OpenSSL.html
+# (Selecciona la versión "Win64 OpenSSL" de la lista)
